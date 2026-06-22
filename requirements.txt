@@ -1,0 +1,10 @@
+# Colab のセル1が自前で pip install するため、このファイルは記録・ローカル実行用です。
+# 再現性を重視する場合は、Colab で動いたときの実バージョンに固定（==）してください。
+# 確認コマンド: !pip freeze | grep -Ei "langchain|faiss|gradio|google-generativeai"
+
+langchain
+langchain-google-genai
+langchain-community
+faiss-cpu
+gradio
+google-generativeai

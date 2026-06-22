@@ -1,0 +1,20 @@
+# --- 実行時に生成される成果物（コミットしない） ---
+faiss_index/
+*.faiss
+*.pkl
+
+# --- 実行時に clone されるドキュメント本体 ---
+vivliostyle.org/
+
+# --- 機密情報（万一ローカルに置いた場合の保険） ---
+.env
+*.key
+secrets.json
+
+# --- Python / Jupyter ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# --- OS ---
+.DS_Store
